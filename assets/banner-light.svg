@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Yizhi Dong (@Sueiran) — AI Graduate Student at Zhejiang University">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f0f6ff"/>
+    </linearGradient>
+    <linearGradient id="meshGradL1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="meshGradL2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="glowBlueL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTealL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClipL">
+      <rect x="1" y="1" width="898" height="228" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClipL)">
+    <rect x="1" y="1" width="898" height="228" rx="14" fill="url(#bgLight)"/>
+
+    <!-- Ambient glows on right -->
+    <circle cx="725" cy="90" r="150" fill="url(#glowBlueL)"/>
+    <circle cx="805" cy="175" r="120" fill="url(#glowTealL)"/>
+
+    <!-- Subtle engineering grid on right side -->
+    <g stroke="#e2e8f0" stroke-width="1" opacity="0.8">
+      <line x1="600" y1="20" x2="600" y2="210"/>
+      <line x1="645" y1="20" x2="645" y2="210"/>
+      <line x1="690" y1="20" x2="690" y2="210"/>
+      <line x1="735" y1="20" x2="735" y2="210"/>
+      <line x1="780" y1="20" x2="780" y2="210"/>
+      <line x1="825" y1="20" x2="825" y2="210"/>
+      <line x1="870" y1="20" x2="870" y2="210"/>
+      <line x1="590" y1="50" x2="880" y2="50"/>
+      <line x1="590" y1="95" x2="880" y2="95"/>
+      <line x1="590" y1="140" x2="880" y2="140"/>
+      <line x1="590" y1="185" x2="880" y2="185"/>
+    </g>
+
+    <!-- 3D soft-tissue deformation mesh motif (top-right) -->
+    <g fill="none">
+      <path d="M 605 92 C 655 44, 715 118, 768 68 C 805 34, 838 56, 868 48" stroke="url(#meshGradL1)" stroke-width="1.8"/>
+      <path d="M 605 112 C 660 66, 720 132, 772 86 C 808 54, 840 76, 868 68" stroke="url(#meshGradL2)" stroke-width="1.4"/>
+      <path d="M 605 132 C 664 90, 724 146, 776 104 C 812 74, 842 96, 868 88" stroke="#0969da" stroke-opacity="0.25" stroke-width="1.1"/>
+      <line x1="668" y1="70" x2="672" y2="108" stroke="#0969da" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+      <line x1="732" y1="96" x2="736" y2="128" stroke="#0f766e" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+      <line x1="794" y1="54" x2="798" y2="90" stroke="#0969da" stroke-opacity="0.4" stroke-dasharray="2 3"/>
+    </g>
+    <circle cx="668" cy="70" r="3" fill="#0969da"/>
+    <circle cx="732" cy="96" r="3" fill="#0f766e"/>
+    <circle cx="794" cy="54" r="3.2" fill="#0969da"/>
+    <circle cx="798" cy="90" r="2.2" fill="#0f766e" opacity="0.8"/>
+
+    <!-- Roofline / GPU memory bandwidth micro-card (bottom-right) -->
+    <g transform="translate(615, 148)">
+      <rect x="0" y="0" width="246" height="54" rx="8" fill="#ffffff" fill-opacity="0.92" stroke="#d0d7de" stroke-width="1"/>
+      <text x="14" y="19" class="mono" font-size="9.5" fill="#57606a" letter-spacing="0.6">ROOFLINE · KV-CACHE · CUDA</text>
+      <line x1="14" y1="44" x2="108" y2="44" stroke="#d0d7de" stroke-width="1"/>
+      <line x1="14" y1="26" x2="14" y2="44" stroke="#d0d7de" stroke-width="1"/>
+      <polyline points="14,44 52,29 106,29" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+      <circle cx="52" cy="29" r="2.5" fill="#0969da"/>
+      <rect x="128" y="29" width="20" height="14" rx="2.5" fill="#ddf4ff" stroke="#0969da" stroke-width="0.9"/>
+      <rect x="153" y="29" width="20" height="14" rx="2.5" fill="#eff6ff" stroke="#0969da" stroke-opacity="0.6" stroke-width="0.9"/>
+      <rect x="178" y="29" width="20" height="14" rx="2.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="0.9"/>
+      <rect x="203" y="29" width="28" height="14" rx="2.5" fill="#f6f8fa" stroke="#afb8c1" stroke-dasharray="2 2" stroke-width="0.9"/>
+    </g>
+
+    <!-- Left typography block -->
+    <circle cx="50" cy="44" r="3.5" fill="#1a7f37"/>
+    <text x="63" y="48" class="mono" font-size="11.5" font-weight="600" fill="#0969da" letter-spacing="0.9">ZHEJIANG UNIVERSITY  ·  M.S. IN ARTIFICIAL INTELLIGENCE</text>
+
+    <text x="44" y="100" class="sans" font-size="36" font-weight="700" fill="#1f2328" letter-spacing="-0.6">Yizhi Dong<tspan dx="14" class="mono" font-size="18" font-weight="500" fill="#57606a">@Sueiran</tspan></text>
+
+    <text x="44" y="133" class="sans" font-size="15.5" font-weight="500" fill="#24292f">Surgical Multimodal Embodied AI  ·  LLM Inference &amp; GPU Systems</text>
+
+    <text x="44" y="159" class="sans" font-size="12.5" fill="#57606a">Intraoperative Deformation &amp; CT Updating · KV Cache &amp; Memory-Bound Opt.</text>
+
+    <!-- Focus pills -->
+    <g transform="translate(44, 178)">
+      <rect x="0" y="0" width="66" height="26" rx="13" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <text x="33" y="17" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#0969da">CUDA</text>
+
+      <rect x="76" y="0" width="66" height="26" rx="13" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <text x="109" y="17" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#1a7f37">ggml</text>
+
+      <rect x="152" y="0" width="108" height="26" rx="13" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <text x="206" y="17" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#8250df">Modern C++</text>
+
+      <rect x="270" y="0" width="166" height="26" rx="13" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <text x="353" y="17" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#0f766e">KV Cache · 3D CT</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="228" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.2"/>
+</svg>
