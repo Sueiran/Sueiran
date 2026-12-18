@@ -1,19 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Yizhi Dong (@Sueiran) — AI Graduate Student at Zhejiang University">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Yizhi Dong (@Sueiran) — Medical AI &amp; GPU Systems Researcher at Zhejiang University">
   <defs>
     <linearGradient id="bgDark" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0d1117"/>
       <stop offset="55%" stop-color="#0f1623"/>
       <stop offset="100%" stop-color="#111b2e"/>
-    </linearGradient>
-    <linearGradient id="meshGrad1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.2"/>
-    </linearGradient>
-    <linearGradient id="meshGrad2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.1"/>
-      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.15"/>
     </linearGradient>
     <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.22"/>
@@ -36,82 +26,113 @@
     <rect x="1" y="1" width="898" height="228" rx="14" fill="url(#bgDark)"/>
 
     <!-- Ambient glows on right -->
-    <circle cx="725" cy="90" r="150" fill="url(#glowBlue)"/>
+    <circle cx="725" cy="82" r="150" fill="url(#glowBlue)"/>
     <circle cx="805" cy="175" r="120" fill="url(#glowTeal)"/>
 
     <!-- Subtle engineering grid on right side -->
     <g stroke="#21262d" stroke-width="1" opacity="0.65">
-      <line x1="600" y1="20" x2="600" y2="210"/>
-      <line x1="645" y1="20" x2="645" y2="210"/>
-      <line x1="690" y1="20" x2="690" y2="210"/>
-      <line x1="735" y1="20" x2="735" y2="210"/>
-      <line x1="780" y1="20" x2="780" y2="210"/>
-      <line x1="825" y1="20" x2="825" y2="210"/>
-      <line x1="870" y1="20" x2="870" y2="210"/>
-      <line x1="590" y1="50" x2="880" y2="50"/>
-      <line x1="590" y1="95" x2="880" y2="95"/>
+      <line x1="600" y1="18" x2="600" y2="212"/>
+      <line x1="645" y1="18" x2="645" y2="212"/>
+      <line x1="690" y1="18" x2="690" y2="212"/>
+      <line x1="735" y1="18" x2="735" y2="212"/>
+      <line x1="780" y1="18" x2="780" y2="212"/>
+      <line x1="825" y1="18" x2="825" y2="212"/>
+      <line x1="870" y1="18" x2="870" y2="212"/>
+      <line x1="590" y1="48" x2="880" y2="48"/>
+      <line x1="590" y1="94" x2="880" y2="94"/>
       <line x1="590" y1="140" x2="880" y2="140"/>
-      <line x1="590" y1="185" x2="880" y2="185"/>
+      <line x1="590" y1="186" x2="880" y2="186"/>
     </g>
 
-    <!-- 3D soft-tissue deformation mesh motif (top-right) -->
-    <g fill="none">
-      <path d="M 605 92 C 655 44, 715 118, 768 68 C 805 34, 838 56, 868 48" stroke="url(#meshGrad1)" stroke-width="1.8"/>
-      <path d="M 605 112 C 660 66, 720 132, 772 86 C 808 54, 840 76, 868 68" stroke="url(#meshGrad2)" stroke-width="1.4"/>
-      <path d="M 605 132 C 664 90, 724 146, 776 104 C 812 74, 842 96, 868 88" stroke="#58a6ff" stroke-opacity="0.3" stroke-width="1.1"/>
-      <!-- Cross deformation vectors -->
-      <line x1="668" y1="70" x2="672" y2="108" stroke="#58a6ff" stroke-opacity="0.35" stroke-dasharray="2 3"/>
-      <line x1="732" y1="96" x2="736" y2="128" stroke="#2dd4bf" stroke-opacity="0.35" stroke-dasharray="2 3"/>
-      <line x1="794" y1="54" x2="798" y2="90" stroke="#58a6ff" stroke-opacity="0.4" stroke-dasharray="2 3"/>
-    </g>
-    <!-- Mesh keypoints -->
-    <circle cx="668" cy="70" r="3" fill="#58a6ff"/>
-    <circle cx="732" cy="96" r="3" fill="#2dd4bf"/>
-    <circle cx="794" cy="54" r="3.2" fill="#58a6ff"/>
-    <circle cx="798" cy="90" r="2.2" fill="#2dd4bf" opacity="0.8"/>
+    <!-- TOP-RIGHT MICRO-CARD: Medical AI — Dynamic 3D CT & Non-Rigid Tissue -->
+    <g transform="translate(604, 22)">
+      <rect x="0" y="0" width="262" height="98" rx="9" fill="#161b22" fill-opacity="0.92" stroke="#30363d" stroke-width="1"/>
+      <circle cx="14" cy="15" r="2.6" fill="#58a6ff"/>
+      <text x="23" y="18.5" class="mono" font-size="9.2" font-weight="600" fill="#79c0ff" letter-spacing="0.6">3D CT · NON-RIGID · SURGICAL AR</text>
 
-    <!-- Roofline / GPU memory bandwidth micro-card (bottom-right) -->
-    <g transform="translate(615, 148)">
-      <rect x="0" y="0" width="246" height="54" rx="8" fill="#161b22" fill-opacity="0.88" stroke="#30363d" stroke-width="1"/>
-      <text x="14" y="19" class="mono" font-size="9.5" fill="#8b949e" letter-spacing="0.6">ROOFLINE · KV-CACHE · CUDA</text>
+      <!-- Mini Axial CT Slice Viewport -->
+      <g transform="translate(12, 27)">
+        <rect x="0" y="0" width="96" height="60" rx="5" fill="#090d14" stroke="#30363d" stroke-width="0.9"/>
+        <line x1="48" y1="4" x2="48" y2="10" stroke="#484f58" stroke-width="0.7"/>
+        <line x1="48" y1="50" x2="48" y2="56" stroke="#484f58" stroke-width="0.7"/>
+        <line x1="4" y1="30" x2="10" y2="30" stroke="#484f58" stroke-width="0.7"/>
+        <line x1="86" y1="30" x2="92" y2="30" stroke="#484f58" stroke-width="0.7"/>
+        <ellipse cx="48" cy="31" rx="39" ry="23" fill="none" stroke="#21262d" stroke-width="0.8"/>
+        <circle cx="48" cy="46" r="4.2" fill="#21262d" stroke="#484f58" stroke-width="0.7"/>
+        <!-- Preop undeformed organ silhouette -->
+        <path d="M 18 32 C 18 16, 36 11, 52 15 C 62 18, 65 26, 56 34 C 46 42, 22 45, 18 32 Z" fill="none" stroke="#c9d1d9" stroke-opacity="0.5" stroke-width="0.9" stroke-dasharray="2.2 2"/>
+        <!-- Deformed organ silhouette -->
+        <path d="M 21 35 C 21 19, 39 14, 55 18 C 65 21, 67 29, 58 37 C 48 44, 25 46, 21 35 Z" fill="#10b981" fill-opacity="0.22" stroke="#34d399" stroke-width="1.2"/>
+        <!-- Intrahepatic vessel tree -->
+        <path d="M 48 25 C 42 26, 36 28, 30 33 M 41 26 C 39 22, 36 20, 32 19 M 44 27 C 46 31, 45 35, 41 38" fill="none" stroke="#38bdf8" stroke-width="1.25" stroke-linecap="round"/>
+        <!-- Embedded target lesion -->
+        <circle cx="34" cy="29" r="3.4" fill="#f43f5e" stroke="#fecdd3" stroke-width="0.7"/>
+        <text x="89" y="10" text-anchor="end" class="mono" font-size="6.8" fill="#8b949e">AXIAL</text>
+      </g>
+
+      <!-- Mini Deformable Surface/Volume Mesh -->
+      <g transform="translate(118, 27)">
+        <rect x="0" y="0" width="132" height="60" rx="5" fill="#0d1117" stroke="#21262d" stroke-width="0.9"/>
+        <path d="M 10 26 C 36 10, 68 38, 96 18 C 108 10, 118 15, 124 14" fill="none" stroke="#58a6ff" stroke-width="1.4" stroke-opacity="0.9"/>
+        <path d="M 10 38 C 36 22, 68 48, 96 30 C 108 22, 118 27, 124 26" fill="none" stroke="#38bdf8" stroke-width="1.15" stroke-opacity="0.65"/>
+        <path d="M 10 49 C 36 35, 68 56, 96 42 C 108 35, 118 39, 124 38" fill="none" stroke="#2dd4bf" stroke-width="1.0" stroke-opacity="0.45"/>
+        <line x1="36" y1="18" x2="38" y2="42" stroke="#58a6ff" stroke-opacity="0.4" stroke-dasharray="2 2"/>
+        <line x1="68" y1="31" x2="70" y2="51" stroke="#2dd4bf" stroke-opacity="0.4" stroke-dasharray="2 2"/>
+        <line x1="96" y1="18" x2="98" y2="42" stroke="#58a6ff" stroke-opacity="0.4" stroke-dasharray="2 2"/>
+        <circle cx="36" cy="18" r="2.6" fill="#58a6ff"/>
+        <circle cx="68" cy="31" r="2.6" fill="#2dd4bf"/>
+        <circle cx="96" cy="18" r="2.6" fill="#58a6ff"/>
+        <circle cx="68" cy="43" r="2.2" fill="#fb7185"/>
+        <text x="124" y="54" text-anchor="end" class="mono" font-size="7.2" fill="#8b949e">3DGS · FEM</text>
+      </g>
+    </g>
+
+    <!-- BOTTOM-RIGHT MICRO-CARD: GPU / LLM Inference Systems -->
+    <g transform="translate(604, 132)">
+      <rect x="0" y="0" width="262" height="76" rx="9" fill="#161b22" fill-opacity="0.92" stroke="#30363d" stroke-width="1"/>
+      <circle cx="14" cy="15" r="2.6" fill="#2dd4bf"/>
+      <text x="23" y="18.5" class="mono" font-size="9.2" font-weight="600" fill="#5eead4" letter-spacing="0.6">ROOFLINE · KV-CACHE · CUDA</text>
+
       <!-- Mini roofline plot -->
-      <line x1="14" y1="44" x2="108" y2="44" stroke="#30363d" stroke-width="1"/>
-      <line x1="14" y1="26" x2="14" y2="44" stroke="#30363d" stroke-width="1"/>
-      <polyline points="14,44 52,29 106,29" fill="none" stroke="#2dd4bf" stroke-width="1.6"/>
-      <circle cx="52" cy="29" r="2.5" fill="#58a6ff"/>
+      <line x1="14" y1="60" x2="116" y2="60" stroke="#30363d" stroke-width="1"/>
+      <line x1="14" y1="30" x2="14" y2="60" stroke="#30363d" stroke-width="1"/>
+      <polyline points="14,60 56,34 114,34" fill="none" stroke="#2dd4bf" stroke-width="1.7"/>
+      <circle cx="56" cy="34" r="2.6" fill="#58a6ff"/>
+      <text x="114" y="56" text-anchor="end" class="mono" font-size="7.2" fill="#8b949e">OP/BYTE</text>
+
       <!-- Mini KV blocks -->
-      <rect x="128" y="29" width="20" height="14" rx="2.5" fill="#1f6feb" fill-opacity="0.35" stroke="#58a6ff" stroke-width="0.9"/>
-      <rect x="153" y="29" width="20" height="14" rx="2.5" fill="#1f6feb" fill-opacity="0.22" stroke="#58a6ff" stroke-opacity="0.7" stroke-width="0.9"/>
-      <rect x="178" y="29" width="20" height="14" rx="2.5" fill="#2dd4bf" fill-opacity="0.25" stroke="#2dd4bf" stroke-width="0.9"/>
-      <rect x="203" y="29" width="28" height="14" rx="2.5" fill="#21262d" stroke="#30363d" stroke-dasharray="2 2" stroke-width="0.9"/>
+      <rect x="132" y="34" width="22" height="18" rx="3" fill="#1f6feb" fill-opacity="0.35" stroke="#58a6ff" stroke-width="0.9"/>
+      <rect x="159" y="34" width="22" height="18" rx="3" fill="#1f6feb" fill-opacity="0.22" stroke="#58a6ff" stroke-opacity="0.7" stroke-width="0.9"/>
+      <rect x="186" y="34" width="22" height="18" rx="3" fill="#2dd4bf" fill-opacity="0.25" stroke="#2dd4bf" stroke-width="0.9"/>
+      <rect x="213" y="34" width="35" height="18" rx="3" fill="#21262d" stroke="#484f58" stroke-dasharray="2 2" stroke-width="0.9"/>
+      <text x="248" y="64" text-anchor="end" class="mono" font-size="7.2" fill="#8b949e">KV COMPRESS</text>
     </g>
 
-    <!-- Left typography block -->
-    <circle cx="50" cy="44" r="3.5" fill="#3fb950"/>
-    <text x="63" y="48" class="mono" font-size="11.5" font-weight="600" fill="#58a6ff" letter-spacing="0.9">ZHEJIANG UNIVERSITY  ·  M.S. IN ARTIFICIAL INTELLIGENCE</text>
+    <!-- LEFT TYPOGRAPHY BLOCK -->
+    <circle cx="50" cy="42" r="3.5" fill="#3fb950"/>
+    <text x="63" y="46" class="mono" font-size="11.5" font-weight="600" fill="#58a6ff" letter-spacing="0.9">ZHEJIANG UNIVERSITY  ·  M.S. IN ARTIFICIAL INTELLIGENCE</text>
 
-    <text x="44" y="100" class="sans" font-size="36" font-weight="700" fill="#f0f6fc" letter-spacing="-0.6">Yizhi Dong<tspan dx="14" class="mono" font-size="18" font-weight="500" fill="#8b949e">@Sueiran</tspan></text>
+    <text x="44" y="98" class="sans" font-size="36" font-weight="700" fill="#f0f6fc" letter-spacing="-0.6">Yizhi Dong<tspan dx="14" class="mono" font-size="18" font-weight="500" fill="#8b949e">@Sueiran</tspan></text>
 
-    <text x="44" y="133" class="sans" font-size="15.5" font-weight="500" fill="#c9d1d9">Surgical Multimodal Embodied AI  ·  LLM Inference &amp; GPU Systems</text>
+    <text x="44" y="131" class="sans" font-size="15.2" font-weight="600" fill="#c9d1d9">Medical AI &amp; Surgical Navigation  ·  LLM Inference &amp; GPU Systems</text>
 
-    <text x="44" y="159" class="sans" font-size="12.5" fill="#8b949e">Intraoperative Deformation &amp; CT Updating · KV Cache &amp; Memory-Bound Opt.</text>
+    <text x="44" y="156" class="sans" font-size="12.4" fill="#8b949e">Dynamic 3D CT &amp; Non-Rigid Tissue Modeling  ·  KV Cache &amp; Memory-Bound Opt.</text>
 
-    <!-- Focus pills -->
+    <!-- Balanced 50/50 Focus Pills (2 Medical AI + 2 GPU/LLM Systems) -->
     <g transform="translate(44, 178)">
-      <rect x="0" y="0" width="66" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="33" y="17" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#79c0ff">CUDA</text>
+      <rect x="0" y="0" width="100" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="50" y="17" text-anchor="middle" class="mono" font-size="11.2" font-weight="600" fill="#79c0ff">Medical AI</text>
 
-      <rect x="76" y="0" width="66" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="109" y="17" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#56d364">ggml</text>
+      <rect x="108" y="0" width="118" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="167" y="17" text-anchor="middle" class="mono" font-size="11.2" font-weight="600" fill="#38bdf8">3DGS · 3D CT</text>
 
-      <rect x="152" y="0" width="108" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="206" y="17" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#d2a8ff">Modern C++</text>
+      <rect x="234" y="0" width="106" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="287" y="17" text-anchor="middle" class="mono" font-size="11.2" font-weight="600" fill="#d2a8ff">CUDA · C++</text>
 
-      <rect x="270" y="0" width="166" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="353" y="17" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#2dd4bf">KV Cache · 3D CT</text>
+      <rect x="348" y="0" width="134" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="415" y="17" text-anchor="middle" class="mono" font-size="11.2" font-weight="600" fill="#5eead4">ggml · KV Cache</text>
     </g>
   </g>
 
-  <!-- Crisp outer border -->
   <rect x="1" y="1" width="898" height="228" rx="14" fill="none" stroke="#30363d" stroke-width="1.2"/>
 </svg>
