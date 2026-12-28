@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="148" viewBox="0 0 470 148" role="img" aria-label="DSformer — DeepResGCN + SMARTformer">
+  <defs>
+    <clipPath id="cclip-0">
+      <rect x="0" y="0" width="470" height="148" rx="14" ry="14"/>
+    </clipPath>
+    <linearGradient id="cbg-0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="65%" stop-color="#0d1b34"/>
+      <stop offset="100%" stop-color="#0f2540"/>
+    </linearGradient>
+    <radialGradient id="cglow-0" cx="82%" cy="55%" r="36%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#38bdf8" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="spglow-0" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cclip-0)">
+    <rect x="0" y="0" width="470" height="148" fill="url(#cbg-0)"/>
+    <rect x="0" y="0" width="470" height="148" fill="url(#grid-0)"/>
+    <rect x="0" y="0" width="470" height="148" fill="url(#cglow-0)"/>
+
+    <!-- Subtle star dots -->
+    <g fill="#bae6fd" opacity="0.35">
+      <rect x="290" y="24" width="2" height="2"/>
+      <rect x="322" y="114" width="2" height="2"/>
+      <rect x="430" y="122" width="2" height="2"/>
+      <rect x="255" y="96" width="2" height="2"/>
+    </g>
+
+    <!-- Top-right external link arrow -->
+    <g stroke="#5eead4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.75">
+      <path d="M442,20 L452,20 L452,30"/>
+      <path d="M452,20 L440,32"/>
+    </g>
+
+    <!-- Title (pixel font) -->
+    <path d="M26.0,26.0h14.4v3.6h-14.4zM26.0,29.6h3.6v3.6h-3.6zM40.4,29.6h3.6v3.6h-3.6zM26.0,33.2h3.6v3.6h-3.6zM40.4,33.2h3.6v3.6h-3.6zM26.0,36.8h3.6v3.6h-3.6zM40.4,36.8h3.6v3.6h-3.6zM26.0,40.4h3.6v3.6h-3.6zM40.4,40.4h3.6v3.6h-3.6zM26.0,44.0h3.6v3.6h-3.6zM40.4,44.0h3.6v3.6h-3.6zM26.0,47.6h14.4v3.6h-14.4zM51.9,26.0h14.4v3.6h-14.4zM48.3,29.6h3.6v3.6h-3.6zM48.3,33.2h3.6v3.6h-3.6zM51.9,36.8h10.8v3.6h-10.8zM62.7,40.4h3.6v3.6h-3.6zM62.7,44.0h3.6v3.6h-3.6zM48.3,47.6h14.4v3.6h-14.4zM77.8,26.0h7.2v3.6h-7.2zM74.2,29.6h3.6v3.6h-3.6zM85.0,29.6h3.6v3.6h-3.6zM74.2,33.2h3.6v3.6h-3.6zM70.6,36.8h10.8v3.6h-10.8zM74.2,40.4h3.6v3.6h-3.6zM74.2,44.0h3.6v3.6h-3.6zM74.2,47.6h3.6v3.6h-3.6zM96.6,33.2h10.8v3.6h-10.8zM93.0,36.8h3.6v3.6h-3.6zM107.4,36.8h3.6v3.6h-3.6zM93.0,40.4h3.6v3.6h-3.6zM107.4,40.4h3.6v3.6h-3.6zM93.0,44.0h3.6v3.6h-3.6zM107.4,44.0h3.6v3.6h-3.6zM96.6,47.6h10.8v3.6h-10.8zM115.3,33.2h3.6v3.6h-3.6zM122.5,33.2h7.2v3.6h-7.2zM115.3,36.8h7.2v3.6h-7.2zM129.7,36.8h3.6v3.6h-3.6zM115.3,40.4h3.6v3.6h-3.6zM115.3,44.0h3.6v3.6h-3.6zM115.3,47.6h3.6v3.6h-3.6zM137.6,33.2h7.2v3.6h-7.2zM148.4,33.2h3.6v3.6h-3.6zM137.6,36.8h3.6v3.6h-3.6zM144.8,36.8h3.6v3.6h-3.6zM152.0,36.8h3.6v3.6h-3.6zM137.6,40.4h3.6v3.6h-3.6zM144.8,40.4h3.6v3.6h-3.6zM152.0,40.4h3.6v3.6h-3.6zM137.6,44.0h3.6v3.6h-3.6zM144.8,44.0h3.6v3.6h-3.6zM152.0,44.0h3.6v3.6h-3.6zM137.6,47.6h3.6v3.6h-3.6zM152.0,47.6h3.6v3.6h-3.6zM163.5,33.2h10.8v3.6h-10.8zM159.9,36.8h3.6v3.6h-3.6zM174.3,36.8h3.6v3.6h-3.6zM159.9,40.4h18.0v3.6h-18.0zM159.9,44.0h3.6v3.6h-3.6zM163.5,47.6h10.8v3.6h-10.8zM182.2,33.2h3.6v3.6h-3.6zM189.4,33.2h7.2v3.6h-7.2zM182.2,36.8h7.2v3.6h-7.2zM196.6,36.8h3.6v3.6h-3.6zM182.2,40.4h3.6v3.6h-3.6zM182.2,44.0h3.6v3.6h-3.6zM182.2,47.6h3.6v3.6h-3.6z" fill="#f8fafc"/>
+
+    <!-- Description -->
+    <text x="26" y="84" class="mono" font-size="14" fill="#cbd5e1">DeepResGCN + SMARTformer</text>
+
+    <!-- Category tag -->
+    <text x="26" y="118" class="mono" font-size="13" font-weight="600" fill="#38bdf8">Spatiotemporal AI</text>
+
+    <!-- Right pixel sprite -->
+    <g filter="url(#spglow-0)">
+      <rect x="380" y="36" width="6" height="6" fill="#0e7490"/><rect x="386" y="36" width="6" height="6" fill="#0e7490"/><rect x="392" y="36" width="6" height="6" fill="#0e7490"/><rect x="398" y="36" width="6" height="6" fill="#0e7490"/><rect x="368" y="42" width="6" height="6" fill="#0e7490"/><rect x="374" y="42" width="6" height="6" fill="#0e7490"/><rect x="380" y="42" width="6" height="6" fill="#22d3ee"/><rect x="386" y="42" width="6" height="6" fill="#22d3ee"/><rect x="392" y="42" width="6" height="6" fill="#22d3ee"/><rect x="398" y="42" width="6" height="6" fill="#22d3ee"/><rect x="404" y="42" width="6" height="6" fill="#0e7490"/><rect x="410" y="42" width="6" height="6" fill="#0e7490"/><rect x="362" y="48" width="6" height="6" fill="#0e7490"/><rect x="368" y="48" width="6" height="6" fill="#22d3ee"/><rect x="374" y="48" width="6" height="6" fill="#22d3ee"/><rect x="380" y="48" width="6" height="6" fill="#67e8f9"/><rect x="386" y="48" width="6" height="6" fill="#67e8f9"/><rect x="392" y="48" width="6" height="6" fill="#67e8f9"/><rect x="398" y="48" width="6" height="6" fill="#67e8f9"/><rect x="404" y="48" width="6" height="6" fill="#22d3ee"/><rect x="410" y="48" width="6" height="6" fill="#22d3ee"/><rect x="416" y="48" width="6" height="6" fill="#0e7490"/><rect x="356" y="54" width="6" height="6" fill="#0e7490"/><rect x="362" y="54" width="6" height="6" fill="#22d3ee"/><rect x="368" y="54" width="6" height="6" fill="#67e8f9"/><rect x="374" y="54" width="6" height="6" fill="#67e8f9"/><rect x="404" y="54" width="6" height="6" fill="#67e8f9"/><rect x="410" y="54" width="6" height="6" fill="#67e8f9"/><rect x="416" y="54" width="6" height="6" fill="#22d3ee"/><rect x="422" y="54" width="6" height="6" fill="#0e7490"/><rect x="356" y="60" width="6" height="6" fill="#0e7490"/><rect x="362" y="60" width="6" height="6" fill="#22d3ee"/><rect x="368" y="60" width="6" height="6" fill="#67e8f9"/><rect x="380" y="60" width="6" height="6" fill="#34d399"/><rect x="386" y="60" width="6" height="6" fill="#34d399"/><rect x="392" y="60" width="6" height="6" fill="#34d399"/><rect x="398" y="60" width="6" height="6" fill="#34d399"/><rect x="410" y="60" width="6" height="6" fill="#67e8f9"/><rect x="416" y="60" width="6" height="6" fill="#22d3ee"/><rect x="422" y="60" width="6" height="6" fill="#0e7490"/><rect x="356" y="66" width="6" height="6" fill="#0e7490"/><rect x="362" y="66" width="6" height="6" fill="#22d3ee"/><rect x="374" y="66" width="6" height="6" fill="#34d399"/><rect x="380" y="66" width="6" height="6" fill="#34d399"/><rect x="386" y="66" width="6" height="6" fill="#ecfeff"/><rect x="392" y="66" width="6" height="6" fill="#ecfeff"/><rect x="398" y="66" width="6" height="6" fill="#34d399"/><rect x="404" y="66" width="6" height="6" fill="#34d399"/><rect x="416" y="66" width="6" height="6" fill="#22d3ee"/><rect x="422" y="66" width="6" height="6" fill="#0e7490"/><rect x="356" y="72" width="6" height="6" fill="#0e7490"/><rect x="362" y="72" width="6" height="6" fill="#22d3ee"/><rect x="374" y="72" width="6" height="6" fill="#34d399"/><rect x="380" y="72" width="6" height="6" fill="#ecfeff"/><rect x="386" y="72" width="6" height="6" fill="#ecfeff"/><rect x="392" y="72" width="6" height="6" fill="#ecfeff"/><rect x="398" y="72" width="6" height="6" fill="#ecfeff"/><rect x="404" y="72" width="6" height="6" fill="#34d399"/><rect x="416" y="72" width="6" height="6" fill="#22d3ee"/><rect x="422" y="72" width="6" height="6" fill="#0e7490"/><rect x="356" y="78" width="6" height="6" fill="#0e7490"/><rect x="362" y="78" width="6" height="6" fill="#22d3ee"/><rect x="368" y="78" width="6" height="6" fill="#67e8f9"/><rect x="380" y="78" width="6" height="6" fill="#34d399"/><rect x="386" y="78" width="6" height="6" fill="#34d399"/><rect x="392" y="78" width="6" height="6" fill="#34d399"/><rect x="398" y="78" width="6" height="6" fill="#34d399"/><rect x="410" y="78" width="6" height="6" fill="#67e8f9"/><rect x="416" y="78" width="6" height="6" fill="#22d3ee"/><rect x="422" y="78" width="6" height="6" fill="#0e7490"/><rect x="356" y="84" width="6" height="6" fill="#0e7490"/><rect x="362" y="84" width="6" height="6" fill="#22d3ee"/><rect x="368" y="84" width="6" height="6" fill="#67e8f9"/><rect x="374" y="84" width="6" height="6" fill="#67e8f9"/><rect x="404" y="84" width="6" height="6" fill="#67e8f9"/><rect x="410" y="84" width="6" height="6" fill="#67e8f9"/><rect x="416" y="84" width="6" height="6" fill="#22d3ee"/><rect x="422" y="84" width="6" height="6" fill="#0e7490"/><rect x="362" y="90" width="6" height="6" fill="#0e7490"/><rect x="368" y="90" width="6" height="6" fill="#22d3ee"/><rect x="374" y="90" width="6" height="6" fill="#22d3ee"/><rect x="380" y="90" width="6" height="6" fill="#67e8f9"/><rect x="386" y="90" width="6" height="6" fill="#67e8f9"/><rect x="392" y="90" width="6" height="6" fill="#67e8f9"/><rect x="398" y="90" width="6" height="6" fill="#67e8f9"/><rect x="404" y="90" width="6" height="6" fill="#22d3ee"/><rect x="410" y="90" width="6" height="6" fill="#22d3ee"/><rect x="416" y="90" width="6" height="6" fill="#0e7490"/><rect x="368" y="96" width="6" height="6" fill="#0e7490"/><rect x="374" y="96" width="6" height="6" fill="#0e7490"/><rect x="380" y="96" width="6" height="6" fill="#22d3ee"/><rect x="386" y="96" width="6" height="6" fill="#22d3ee"/><rect x="392" y="96" width="6" height="6" fill="#22d3ee"/><rect x="398" y="96" width="6" height="6" fill="#22d3ee"/><rect x="404" y="96" width="6" height="6" fill="#0e7490"/><rect x="410" y="96" width="6" height="6" fill="#0e7490"/><rect x="380" y="102" width="6" height="6" fill="#0e7490"/><rect x="386" y="102" width="6" height="6" fill="#0e7490"/><rect x="392" y="102" width="6" height="6" fill="#0e7490"/><rect x="398" y="102" width="6" height="6" fill="#0e7490"/>
+    </g>
+
+    <rect x="0.75" y="0.75" width="468.5" height="146.5" rx="13.5" ry="13.5" fill="none" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1.5"/>
+  </g>
+</svg>

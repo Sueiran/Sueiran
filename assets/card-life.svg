@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="148" viewBox="0 0 470 148" role="img" aria-label="Life Unwritten — Interactive life simulator">
+  <defs>
+    <clipPath id="cclip-3">
+      <rect x="0" y="0" width="470" height="148" rx="14" ry="14"/>
+    </clipPath>
+    <linearGradient id="cbg-3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="65%" stop-color="#0d1b34"/>
+      <stop offset="100%" stop-color="#0f2540"/>
+    </linearGradient>
+    <radialGradient id="cglow-3" cx="82%" cy="55%" r="36%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-3" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#38bdf8" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="spglow-3" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cclip-3)">
+    <rect x="0" y="0" width="470" height="148" fill="url(#cbg-3)"/>
+    <rect x="0" y="0" width="470" height="148" fill="url(#grid-3)"/>
+    <rect x="0" y="0" width="470" height="148" fill="url(#cglow-3)"/>
+
+    <!-- Subtle star dots -->
+    <g fill="#bae6fd" opacity="0.35">
+      <rect x="290" y="24" width="2" height="2"/>
+      <rect x="322" y="114" width="2" height="2"/>
+      <rect x="430" y="122" width="2" height="2"/>
+      <rect x="255" y="96" width="2" height="2"/>
+    </g>
+
+    <!-- Top-right external link arrow -->
+    <g stroke="#5eead4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.75">
+      <path d="M442,20 L452,20 L452,30"/>
+      <path d="M452,20 L440,32"/>
+    </g>
+
+    <!-- Title (pixel font) -->
+    <path d="M26.0,26.0h3.6v3.6h-3.6zM26.0,29.6h3.6v3.6h-3.6zM26.0,33.2h3.6v3.6h-3.6zM26.0,36.8h3.6v3.6h-3.6zM26.0,40.4h3.6v3.6h-3.6zM26.0,44.0h3.6v3.6h-3.6zM26.0,47.6h18.0v3.6h-18.0zM55.5,26.0h3.6v3.6h-3.6zM51.9,33.2h7.2v3.6h-7.2zM55.5,36.8h3.6v3.6h-3.6zM55.5,40.4h3.6v3.6h-3.6zM55.5,44.0h3.6v3.6h-3.6zM51.9,47.6h10.8v3.6h-10.8zM77.8,26.0h7.2v3.6h-7.2zM74.2,29.6h3.6v3.6h-3.6zM85.0,29.6h3.6v3.6h-3.6zM74.2,33.2h3.6v3.6h-3.6zM70.6,36.8h10.8v3.6h-10.8zM74.2,40.4h3.6v3.6h-3.6zM74.2,44.0h3.6v3.6h-3.6zM74.2,47.6h3.6v3.6h-3.6zM96.6,33.2h10.8v3.6h-10.8zM93.0,36.8h3.6v3.6h-3.6zM107.4,36.8h3.6v3.6h-3.6zM93.0,40.4h18.0v3.6h-18.0zM93.0,44.0h3.6v3.6h-3.6zM96.6,47.6h10.8v3.6h-10.8zM130.4,26.0h3.6v3.6h-3.6zM144.8,26.0h3.6v3.6h-3.6zM130.4,29.6h3.6v3.6h-3.6zM144.8,29.6h3.6v3.6h-3.6zM130.4,33.2h3.6v3.6h-3.6zM144.8,33.2h3.6v3.6h-3.6zM130.4,36.8h3.6v3.6h-3.6zM144.8,36.8h3.6v3.6h-3.6zM130.4,40.4h3.6v3.6h-3.6zM144.8,40.4h3.6v3.6h-3.6zM130.4,44.0h3.6v3.6h-3.6zM144.8,44.0h3.6v3.6h-3.6zM134.0,47.6h10.8v3.6h-10.8zM152.7,33.2h14.4v3.6h-14.4zM152.7,36.8h3.6v3.6h-3.6zM167.1,36.8h3.6v3.6h-3.6zM152.7,40.4h3.6v3.6h-3.6zM167.1,40.4h3.6v3.6h-3.6zM152.7,44.0h3.6v3.6h-3.6zM167.1,44.0h3.6v3.6h-3.6zM152.7,47.6h3.6v3.6h-3.6zM167.1,47.6h3.6v3.6h-3.6zM175.0,33.2h3.6v3.6h-3.6zM189.4,33.2h3.6v3.6h-3.6zM175.0,36.8h3.6v3.6h-3.6zM182.2,36.8h3.6v3.6h-3.6zM189.4,36.8h3.6v3.6h-3.6zM175.0,40.4h3.6v3.6h-3.6zM182.2,40.4h3.6v3.6h-3.6zM189.4,40.4h3.6v3.6h-3.6zM175.0,44.0h3.6v3.6h-3.6zM182.2,44.0h3.6v3.6h-3.6zM189.4,44.0h3.6v3.6h-3.6zM178.6,47.6h3.6v3.6h-3.6zM185.8,47.6h3.6v3.6h-3.6zM197.4,33.2h3.6v3.6h-3.6zM204.6,33.2h7.2v3.6h-7.2zM197.4,36.8h7.2v3.6h-7.2zM211.8,36.8h3.6v3.6h-3.6zM197.4,40.4h3.6v3.6h-3.6zM197.4,44.0h3.6v3.6h-3.6zM197.4,47.6h3.6v3.6h-3.6zM226.9,26.0h3.6v3.6h-3.6zM223.3,33.2h7.2v3.6h-7.2zM226.9,36.8h3.6v3.6h-3.6zM226.9,40.4h3.6v3.6h-3.6zM226.9,44.0h3.6v3.6h-3.6zM223.3,47.6h10.8v3.6h-10.8zM245.6,26.0h3.6v3.6h-3.6zM245.6,29.6h3.6v3.6h-3.6zM242.0,33.2h14.4v3.6h-14.4zM245.6,36.8h3.6v3.6h-3.6zM245.6,40.4h3.6v3.6h-3.6zM245.6,44.0h3.6v3.6h-3.6zM256.4,44.0h3.6v3.6h-3.6zM249.2,47.6h7.2v3.6h-7.2zM267.9,26.0h3.6v3.6h-3.6zM267.9,29.6h3.6v3.6h-3.6zM264.3,33.2h14.4v3.6h-14.4zM267.9,36.8h3.6v3.6h-3.6zM267.9,40.4h3.6v3.6h-3.6zM267.9,44.0h3.6v3.6h-3.6zM278.7,44.0h3.6v3.6h-3.6zM271.5,47.6h7.2v3.6h-7.2zM290.2,33.2h10.8v3.6h-10.8zM286.6,36.8h3.6v3.6h-3.6zM301.0,36.8h3.6v3.6h-3.6zM286.6,40.4h18.0v3.6h-18.0zM286.6,44.0h3.6v3.6h-3.6zM290.2,47.6h10.8v3.6h-10.8zM309.0,33.2h14.4v3.6h-14.4zM309.0,36.8h3.6v3.6h-3.6zM323.4,36.8h3.6v3.6h-3.6zM309.0,40.4h3.6v3.6h-3.6zM323.4,40.4h3.6v3.6h-3.6zM309.0,44.0h3.6v3.6h-3.6zM323.4,44.0h3.6v3.6h-3.6zM309.0,47.6h3.6v3.6h-3.6zM323.4,47.6h3.6v3.6h-3.6z" fill="#f8fafc"/>
+
+    <!-- Description -->
+    <text x="26" y="84" class="mono" font-size="14" fill="#cbd5e1">Interactive life simulator</text>
+
+    <!-- Category tag -->
+    <text x="26" y="118" class="mono" font-size="13" font-weight="600" fill="#c084fc">Web Game</text>
+
+    <!-- Right pixel sprite -->
+    <g filter="url(#spglow-3)">
+      <rect x="364" y="46" width="6" height="6" fill="#a78bfa"/><rect x="370" y="46" width="6" height="6" fill="#a78bfa"/><rect x="400" y="46" width="6" height="6" fill="#a78bfa"/><rect x="406" y="46" width="6" height="6" fill="#a78bfa"/><rect x="358" y="52" width="6" height="6" fill="#a78bfa"/><rect x="364" y="52" width="6" height="6" fill="#c084fc"/><rect x="370" y="52" width="6" height="6" fill="#c084fc"/><rect x="376" y="52" width="6" height="6" fill="#a78bfa"/><rect x="394" y="52" width="6" height="6" fill="#a78bfa"/><rect x="400" y="52" width="6" height="6" fill="#c084fc"/><rect x="406" y="52" width="6" height="6" fill="#c084fc"/><rect x="412" y="52" width="6" height="6" fill="#a78bfa"/><rect x="358" y="58" width="6" height="6" fill="#a78bfa"/><rect x="364" y="58" width="6" height="6" fill="#c084fc"/><rect x="370" y="58" width="6" height="6" fill="#f5d0fe"/><rect x="376" y="58" width="6" height="6" fill="#c084fc"/><rect x="382" y="58" width="6" height="6" fill="#a78bfa"/><rect x="388" y="58" width="6" height="6" fill="#a78bfa"/><rect x="394" y="58" width="6" height="6" fill="#c084fc"/><rect x="400" y="58" width="6" height="6" fill="#c084fc"/><rect x="406" y="58" width="6" height="6" fill="#c084fc"/><rect x="412" y="58" width="6" height="6" fill="#a78bfa"/><rect x="358" y="64" width="6" height="6" fill="#a78bfa"/><rect x="364" y="64" width="6" height="6" fill="#c084fc"/><rect x="370" y="64" width="6" height="6" fill="#c084fc"/><rect x="376" y="64" width="6" height="6" fill="#c084fc"/><rect x="382" y="64" width="6" height="6" fill="#c084fc"/><rect x="388" y="64" width="6" height="6" fill="#c084fc"/><rect x="394" y="64" width="6" height="6" fill="#c084fc"/><rect x="400" y="64" width="6" height="6" fill="#c084fc"/><rect x="406" y="64" width="6" height="6" fill="#c084fc"/><rect x="412" y="64" width="6" height="6" fill="#a78bfa"/><rect x="358" y="70" width="6" height="6" fill="#a78bfa"/><rect x="364" y="70" width="6" height="6" fill="#c084fc"/><rect x="370" y="70" width="6" height="6" fill="#c084fc"/><rect x="376" y="70" width="6" height="6" fill="#c084fc"/><rect x="382" y="70" width="6" height="6" fill="#c084fc"/><rect x="388" y="70" width="6" height="6" fill="#c084fc"/><rect x="394" y="70" width="6" height="6" fill="#c084fc"/><rect x="400" y="70" width="6" height="6" fill="#c084fc"/><rect x="406" y="70" width="6" height="6" fill="#c084fc"/><rect x="412" y="70" width="6" height="6" fill="#a78bfa"/><rect x="364" y="76" width="6" height="6" fill="#a78bfa"/><rect x="370" y="76" width="6" height="6" fill="#c084fc"/><rect x="376" y="76" width="6" height="6" fill="#c084fc"/><rect x="382" y="76" width="6" height="6" fill="#c084fc"/><rect x="388" y="76" width="6" height="6" fill="#c084fc"/><rect x="394" y="76" width="6" height="6" fill="#c084fc"/><rect x="400" y="76" width="6" height="6" fill="#c084fc"/><rect x="406" y="76" width="6" height="6" fill="#a78bfa"/><rect x="370" y="82" width="6" height="6" fill="#a78bfa"/><rect x="376" y="82" width="6" height="6" fill="#c084fc"/><rect x="382" y="82" width="6" height="6" fill="#c084fc"/><rect x="388" y="82" width="6" height="6" fill="#c084fc"/><rect x="394" y="82" width="6" height="6" fill="#c084fc"/><rect x="400" y="82" width="6" height="6" fill="#a78bfa"/><rect x="376" y="88" width="6" height="6" fill="#a78bfa"/><rect x="382" y="88" width="6" height="6" fill="#c084fc"/><rect x="388" y="88" width="6" height="6" fill="#c084fc"/><rect x="394" y="88" width="6" height="6" fill="#a78bfa"/><rect x="382" y="94" width="6" height="6" fill="#a78bfa"/><rect x="388" y="94" width="6" height="6" fill="#a78bfa"/>
+    </g>
+
+    <rect x="0.75" y="0.75" width="468.5" height="146.5" rx="13.5" ry="13.5" fill="none" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1.5"/>
+  </g>
+</svg>
